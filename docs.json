@@ -1,0 +1,97 @@
+{
+  "theme": "mint",
+  "name": "MyT Guide",
+  "colors": {
+    "primary": "#16A34A",
+    "light": "#07C983",
+    "dark": "#15803D"
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "favicon": "/favicon.svg",
+  "navbar": {
+    "links": [
+      {
+        "href": "mailto:support@mintlify.com",
+        "label": "Support"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://app.mintlify.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ],
+    "display": "header"
+  },
+  "description": "mytv activation Guide offers step-by-step help for activating Prime Video on your TV, setting up Smart TVs, Fire TV Stick and Roku, managing your account, and fixing common activation issues.",
+  "navigation": {
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Documentation",
+          "icon": "book-open-cover",
+          "href": "https://mintlify.com/docs"
+        },
+        {
+          "anchor": "Blog",
+          "icon": "newspaper",
+          "href": "https://mintlify.com/blog"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "introduction",
+          "how-to-activate",
+          "create-amazon-account"
+        ]
+      },
+      {
+        "group": "Device Setup",
+        "pages": [
+          "activate-on-smart-tv",
+          "activate-on-firestick",
+          "activate-on-roku"
+        ]
+      },
+      {
+        "group": "Troubleshooting & Help",
+        "pages": [
+          "troubleshooting",
+          "faq"
+        ]
+      },
+      {
+        "group": "Manage Your Account",
+        "pages": [
+          "manage-subscription",
+          "parental-controls"
+        ]
+      }
+    ]
+  }
+}
